@@ -1,0 +1,16 @@
+# Optional ML extras for the BERT intent classifier (Phase 8).
+#
+# The base application (requirements.txt) does NOT need these: without them
+# the chat falls back to the rule-based intent engine, which is fully
+# functional. Install only to train/run the classifier:
+#
+#     pip install -r requirements-ml.txt
+#     python -m scripts.train_intent
+#
+# Versions are pinned to stay compatible with CPU-only PyTorch 2.2.x.
+torch==2.2.1
+transformers==4.44.2
+huggingface-hub==0.24.6
+accelerate==0.33.0
+scikit-learn==1.5.0
+numpy>=1.26,<2
